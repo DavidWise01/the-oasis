@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 45
+slug  : the-oasis
+seal  : 26d8ae3bd78ac5df6c13a8c327acb10d22c5ddf6f28e32ece086407a106a1f6a
+prev  : 29f3b07960c683722b570ff456b6ed51ccf9dafea8677809c292f120c3c6843e
+link  : 7e49e9fd95dcfa43f5ad63817155deb12fa05b41270e8626d829b6c5e1b87743
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
